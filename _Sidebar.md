@@ -31,7 +31,7 @@
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;├─ Multiblock Script&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Phoenixvine's-Multiblock-Creator-Script">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-TFG自定义Kubejs脚本">[CN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BPT_BR%5D-Script-Cria%C3%A7%C3%A3o-Multibloco-de-Phoenixvine">[PT-BR]</a><br>
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
-&nbsp;│&nbsp;&nbsp;&nbsp;├─ Datagen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Java-Datagen">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BPT_BR%5D-Gera%C3%A7%C3%A3o-Dados-Java">[PT-BR]</a><br>
+&nbsp;│&nbsp;&nbsp;&nbsp;├─ Datagen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Java-Datagen">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-Java-Datagen">[CN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BPT_BR%5D-Gera%C3%A7%C3%A3o-Dados-Java">[PT-BR]</a><br>
 &nbsp;│&nbsp;&nbsp;&nbsp;│<br>
 &nbsp;│&nbsp;&nbsp;&nbsp;└─ Worldgen&nbsp;&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BEN%5D-Worldgen-notes">[EN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BCN%5D-世界生成说明">[CN]</a>&nbsp;<a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern/wiki/%5BPT_BR%5D-Notas-gera%C3%A7%C3%A3o-mundo">[PT-BR]</a><br>
 &nbsp;│<br>
