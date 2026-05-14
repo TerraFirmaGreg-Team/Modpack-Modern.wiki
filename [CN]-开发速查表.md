@@ -218,7 +218,7 @@ Wormsignhandlermixin 中有一个很好的例子。由于 mod/maven 可能表现
 ## 阻止自动生成
 [文档](https://github.com/GreateBeyondTheHorizon/Greate/wiki)
 
-如果您想为格雷科技机器生成一个配方，但_不_希望 greate 自动生成一个配方（例如，一个您不希望出现在机械压印机中的弯曲机配方），请在配方 ID 的末尾加上 `_electric_only` 或 `_manual_only`。
+如果您想为格雷科技机器生成一个配方，但_不_希望 greate 自动生成一个配方（例如，一个您不希望出现在机械压印机中的卷板机配方），请在配方 ID 的末尾加上 `_electric_only` 或 `_manual_only`。
 （`_manual_only` 灵感来源于原版 Create，此后缀可以阻止 Create 根据熔炼配方等生成批量高炉配方）
 
 # Firmalife
