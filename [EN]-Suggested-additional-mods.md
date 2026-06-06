@@ -9,7 +9,7 @@ Here's some more mods that are compatible with TFG but aren't included by defaul
 
 ### Third Person
 * ***Shoulder Surfing Reloaded*** ([CF](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded), [MR](https://modrinth.com/mod/shoulder-surfing-reloaded/)) - Improved third person camera mod. Client-side, so you can install it even if you're playing on someone else's server.
-* ***Third Person Shooting: Zero*** ([CF](https://www.curseforge.com/minecraft/mc-mods/third-person-shooting), [MR](https://modrinth.com/mod/third-person-shooting-zero)) - Adds compatibility between Shoulder Surfing Reloaded and TACZ (the gun mod)
+    * ***Third Person Shooting: Zero*** ([CF](https://www.curseforge.com/minecraft/mc-mods/third-person-shooting), [MR](https://modrinth.com/mod/third-person-shooting-zero)) - Adds compatibility between Shoulder Surfing Reloaded and TACZ (the gun mod)
 
 ## Content with custom recipes
 * ***Create: Sound of Steam*** ([CF](https://www.curseforge.com/minecraft/mc-mods/create-sound-of-steam), [MR](https://modrinth.com/mod/create-sound-of-steam/)) - expands on create's Steam Whistle and adds a ton more options to let you play music. Not included by default because of how niche it is. We include our own recipes for it though.
